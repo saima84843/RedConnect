@@ -1,0 +1,21 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <a href="{{ url_for('index') }}">
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="RedConnect Logo">
+      </a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="{{ url_for('index') }}" class="hover-underline">Home</a></li>
+      <li><a href="{{ url_for('search') }}" class="hover-underline">Search Blood</a></li>
+      <li><a href="{{ url_for('user_requests') }}" class="hover-underline">Requests</a></li>
+      <li><a href="{{ url_for('profile') }}" class="hover-underline">Profile</a></li>
+
+      <!-- Admin-only link -->
+      <li class="admin-only"><a href="{{ url_for('dashboard_admin') }}" class="hover-underline">Admin</a></li>
+
+      <li><a href="{{ url_for('login') }}" id="auth-link" class="btn-login">Login</a></li>
+    </ul>
+  </div>
+</nav>
